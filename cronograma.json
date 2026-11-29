@@ -531,6 +531,20 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "O último leitor",
+          "pages": 161,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "A greve do sexo (Lisístrata)",
+          "pages": 92,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -1095,6 +1109,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Os cus de judas",
+          "pages": 200,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -1201,6 +1222,13 @@
         {
           "title": "Faroestes",
           "pages": 126,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Prometeu acorrentado",
+          "pages": 86,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -1635,6 +1663,13 @@
         {
           "title": "Os bestializados: O Rio de Janeiro e a República que não foi",
           "pages": 192,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Número zero",
+          "pages": 178,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2197,8 +2232,8 @@
           "finishedOn": ""
         },
         {
-          "title": "A greve do sexo (Lisístrata)",
-          "pages": 92,
+          "title": "Ética a Nicômaco",
+          "pages": 256,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2273,13 +2308,6 @@
         {
           "title": "Fédon: ou Sobre a alma",
           "pages": 334,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Prometeu acorrentado",
-          "pages": 86,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2411,13 +2439,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Tudo é rio",
-          "pages": 197,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Muito longe de casa",
           "pages": 244,
           "read": 0,
@@ -2430,6 +2451,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "As cruzadas: a história oficial da guerra pela Terra Santa",
+          "pages": 962,
+          "read": 0
         },
         {
           "title": "Biblia I",
@@ -2558,22 +2584,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Terra sonâmbula",
-          "pages": 250,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Os miseráveis",
           "pages": 2076,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Os cus de judas",
-          "pages": 200,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2586,15 +2598,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Número zero",
-          "pages": 178,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "O último leitor",
-          "pages": 161,
+          "title": "Visões da liberdade: Uma história das últimas décadas da escravidão na Corte",
+          "pages": 439,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3113,6 +3118,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Heróis e maravilhas da Idade Média",
+          "pages": 255,
+          "read": 0
         }
       ]
     },
@@ -3735,13 +3745,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Um médico rural",
-          "pages": 88,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "O 18 de brumário de Luís Bonaparte",
           "pages": 176,
           "read": 0,
@@ -3842,6 +3845,13 @@
         {
           "title": "Feliz ano velho",
           "pages": 272,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Terra sonâmbula",
+          "pages": 250,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3998,6 +4008,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Tudo é rio",
+          "pages": 197,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Ecos da folia",
           "pages": 432,
           "read": 0,
@@ -4080,6 +4097,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "O outono da Idade Média",
+          "pages": 771,
+          "read": 0
         },
         {
           "title": "Contos tradicionais do Brasil",
@@ -4397,6 +4419,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Um médico rural",
+          "pages": 88,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Os Lusíadas (Edição Didática) - Volume I",
           "pages": 504,
           "read": 0,
@@ -4495,22 +4524,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Ética a Nicômaco",
-          "pages": 256,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "A distinção: Crítica social do julgamento",
           "pages": 560,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Visões da liberdade: Uma história das últimas décadas da escravidão na Corte",
-          "pages": 439,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4519,5 +4534,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-11-29T02:15:18.435Z"
+  "updatedAt": "2026-11-29T02:34:02.719Z"
 }
