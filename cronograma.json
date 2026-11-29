@@ -635,13 +635,6 @@
           "finishedOn": ""
         },
         {
-          "title": "O reino",
-          "pages": 546,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Precisamos de novos nomes",
           "pages": 255,
           "read": 0,
@@ -866,6 +859,13 @@
           "finishedOn": ""
         },
         {
+          "title": "O corpo encantado das ruas",
+          "pages": 176,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Os persas",
           "pages": 77,
           "read": 0,
@@ -1078,6 +1078,20 @@
         {
           "title": "In Nomine Dei",
           "pages": 164,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "A morte em Veneza & Tonio Kröger",
+          "pages": 275,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Nightflyers",
+          "pages": 160,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3140,6 +3154,13 @@
           "finishedOn": ""
         },
         {
+          "title": "O reino",
+          "pages": 546,
+          "read": 5,
+          "startedOn": "2026-11-28",
+          "finishedOn": ""
+        },
+        {
           "title": "Nas Ruínas do Neoliberalismo: a Ascensão da Política Antidemocrática no Ocidente",
           "pages": 256,
           "read": 0,
@@ -3805,13 +3826,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Nightflyers",
-          "pages": 160,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "A máquina do golpe: 1964: Como foi desmontada a democracia no Brasil",
           "pages": 394,
           "read": 0,
@@ -3828,13 +3842,6 @@
         {
           "title": "Feliz ano velho",
           "pages": 272,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "A morte em Veneza & Tonio Kröger",
-          "pages": 275,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4299,13 +4306,6 @@
           "finishedOn": ""
         },
         {
-          "title": "O corpo encantado das ruas",
-          "pages": 176,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Samba de enredo: História e arte",
           "pages": 266,
           "read": 0,
@@ -4519,5 +4519,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-11-29T01:37:34.955Z"
+  "updatedAt": "2026-11-29T02:13:29.986Z"
 }
