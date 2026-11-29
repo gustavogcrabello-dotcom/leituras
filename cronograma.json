@@ -127,13 +127,6 @@
           "finishedOn": ""
         },
         {
-          "title": "O livro de areia",
-          "pages": 116,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Ficções (Borges)",
           "pages": 177,
           "read": 0,
@@ -3879,6 +3872,13 @@
           "finishedOn": ""
         },
         {
+          "title": "O livro de areia",
+          "pages": 116,
+          "read": 4,
+          "startedOn": "2026-11-28",
+          "finishedOn": ""
+        },
+        {
           "title": "Água viva",
           "pages": 96,
           "read": 0,
@@ -4519,5 +4519,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-11-28T23:10:10.211Z"
+  "updatedAt": "2026-11-29T01:36:41.277Z"
 }
