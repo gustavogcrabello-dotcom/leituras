@@ -295,6 +295,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Mapas e ficções",
+          "pages": 198,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Bullshit jobs",
           "pages": 369,
           "read": 0,
@@ -591,6 +598,11 @@
           "read": 61,
           "startedOn": "2026-09-09",
           "finishedOn": ""
+        },
+        {
+          "title": "Os assassinatos da Casa Decagonal",
+          "pages": 285,
+          "read": 0
         },
         {
           "title": "Salvar o fogo",
@@ -2029,6 +2041,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Os sons dos negros no Brasil",
+          "pages": 152,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Seu paciente favorito",
           "pages": 157,
           "read": 0,
@@ -2455,7 +2474,9 @@
         {
           "title": "As cruzadas: a história oficial da guerra pela Terra Santa",
           "pages": 962,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Biblia I",
@@ -2649,6 +2670,11 @@
           "read": 56,
           "startedOn": "2026-09-23",
           "finishedOn": ""
+        },
+        {
+          "title": "O incolor Tsukuru Tazaki e seus anos de peregrinação",
+          "pages": 317,
+          "read": 0
         },
         {
           "title": "Cosmos",
@@ -3122,7 +3148,9 @@
         {
           "title": "Heróis e maravilhas da Idade Média",
           "pages": 255,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -3169,6 +3197,11 @@
           "read": 5,
           "startedOn": "2026-11-28",
           "finishedOn": ""
+        },
+        {
+          "title": "Três tons de blue: As trajetórias de Miles Davis, John Coltrane e Bill Evans",
+          "pages": 663,
+          "read": 0
         },
         {
           "title": "Nas Ruínas do Neoliberalismo: a Ascensão da Política Antidemocrática no Ocidente",
@@ -3430,13 +3463,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Os sons dos negros no Brasil",
-          "pages": 152,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Os sons que vêm da rua",
           "pages": 240,
           "read": 0,
@@ -3467,13 +3493,6 @@
         {
           "title": "Freud, Obras completas XII",
           "pages": 312,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Mapas e ficções",
-          "pages": 198,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4101,7 +4120,9 @@
         {
           "title": "O outono da Idade Média",
           "pages": 771,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Contos tradicionais do Brasil",
@@ -4534,5 +4555,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-11-29T02:51:50.862Z"
+  "updatedAt": "2026-12-02T15:04:15.553Z"
 }
