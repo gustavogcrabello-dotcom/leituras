@@ -602,7 +602,9 @@
         {
           "title": "Os assassinatos da Casa Decagonal",
           "pages": 285,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Salvar o fogo",
@@ -1176,6 +1178,11 @@
           "finishedOn": ""
         },
         {
+          "title": "Dossiê fantasma",
+          "pages": 432,
+          "read": 0
+        },
+        {
           "title": "Erva brava",
           "pages": 116,
           "read": 0,
@@ -1675,13 +1682,6 @@
         {
           "title": "Os bestializados: O Rio de Janeiro e a República que não foi",
           "pages": 192,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Número zero",
-          "pages": 178,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2624,6 +2624,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Número zero",
+          "pages": 178,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2674,7 +2681,9 @@
         {
           "title": "O incolor Tsukuru Tazaki e seus anos de peregrinação",
           "pages": 317,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Cosmos",
@@ -3201,7 +3210,9 @@
         {
           "title": "Três tons de blue: As trajetórias de Miles Davis, John Coltrane e Bill Evans",
           "pages": 663,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Nas Ruínas do Neoliberalismo: a Ascensão da Política Antidemocrática no Ocidente",
@@ -4555,5 +4566,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-02T15:04:34.923Z"
+  "updatedAt": "2026-12-02T22:23:42.119Z"
 }
