@@ -2143,7 +2143,9 @@
         {
           "title": "João Guimarães Rosa: uma biografia",
           "pages": 1106,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "A vida invisível de Eurídice Gusmão",
@@ -3982,6 +3984,11 @@
           "finishedOn": ""
         },
         {
+          "title": "O tesoureiro",
+          "pages": 173,
+          "read": 0
+        },
+        {
           "title": "Maldito invento dum baronete",
           "pages": 184,
           "read": 0,
@@ -4573,5 +4580,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-11T16:00:20.937Z"
+  "updatedAt": "2026-12-11T16:01:32.645Z"
 }
