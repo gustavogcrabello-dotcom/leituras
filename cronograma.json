@@ -1,5 +1,5 @@
 {
-  "start": "2026-12-03",
+  "start": "2026-12-15",
   "pagesPerDay": 80,
   "weekdays": [
     true,
@@ -552,6 +552,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Capão pecado",
+          "pages": 176,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -964,6 +971,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Relato de um certo Oriente",
+          "pages": 152,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Neca: Romance em bajubá",
           "pages": 100,
           "read": 0,
@@ -1180,7 +1194,9 @@
         {
           "title": "Dossiê fantasma",
           "pages": 432,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Erva brava",
@@ -1619,6 +1635,13 @@
         {
           "title": "As luzes de setembro",
           "pages": 226,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Essa gente",
+          "pages": 200,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2118,6 +2141,11 @@
           "finishedOn": ""
         },
         {
+          "title": "João Guimarães Rosa: uma biografia",
+          "pages": 1106,
+          "read": 0
+        },
+        {
           "title": "A vida invisível de Eurídice Gusmão",
           "pages": 210,
           "read": 0,
@@ -2153,13 +2181,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Relato de um certo Oriente",
-          "pages": 152,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Os vestígios do dia",
           "pages": 307,
           "read": 0,
@@ -2183,13 +2204,6 @@
         {
           "title": "Com sangue",
           "pages": 537,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Essa gente",
-          "pages": 200,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2237,22 +2251,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Capão pecado",
-          "pages": 176,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Pele negra, máscaras brancas",
           "pages": 336,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Ética a Nicômaco",
-          "pages": 256,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2626,8 +2626,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Número zero",
-          "pages": 178,
+          "title": "Ética a Nicômaco",
+          "pages": 256,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4561,10 +4561,17 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Número zero",
+          "pages": 178,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-02T22:23:42.119Z"
+  "updatedAt": "2026-12-11T16:00:20.937Z"
 }
