@@ -543,6 +543,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "A resistência",
+          "pages": 153,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -631,6 +638,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "O anjo pornográfico",
+          "pages": 745,
+          "read": 0
         },
         {
           "title": "A mão esquerda da escuridão",
@@ -1060,13 +1072,6 @@
           "finishedOn": ""
         },
         {
-          "title": "A resistência",
-          "pages": 153,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "A guerra dos mundos",
           "pages": 329,
           "read": 0,
@@ -1102,13 +1107,6 @@
           "finishedOn": ""
         },
         {
-          "title": "In Nomine Dei",
-          "pages": 164,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "A morte em Veneza & Tonio Kröger",
           "pages": 275,
           "read": 0,
@@ -1116,22 +1114,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Nightflyers",
-          "pages": 160,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Os cus de judas",
           "pages": 200,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "A greve do sexo (Lisístrata)",
-          "pages": 92,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -1409,13 +1393,6 @@
         {
           "title": "O invasor",
           "pages": 118,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "A bela Madame Vargas",
-          "pages": 76,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -1703,6 +1680,13 @@
         {
           "title": "Os bestializados: O Rio de Janeiro e a República que não foi",
           "pages": 192,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Feliz ano novo",
+          "pages": 172,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2263,6 +2247,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "A bela Madame Vargas",
+          "pages": 76,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2631,6 +2622,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "In Nomine Dei",
+          "pages": 164,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2733,6 +2731,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "O homem do castelo alto",
+          "pages": 324,
+          "read": 0
         },
         {
           "title": "Quatro peças: A gaivota, Tio Vânia, Três irmãs e O jardim das cerejeiras",
@@ -3066,13 +3069,6 @@
         {
           "title": "Esperando Godot",
           "pages": 192,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Feliz ano novo",
-          "pages": 172,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3899,6 +3895,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "A greve do sexo (Lisístrata)",
+          "pages": 92,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -4596,10 +4599,17 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Nightflyers",
+          "pages": 160,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-13T01:19:42.591Z"
+  "updatedAt": "2026-12-13T01:28:21.465Z"
 }
