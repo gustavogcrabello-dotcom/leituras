@@ -108,7 +108,9 @@
         {
           "title": "Vineland",
           "pages": 504,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Civilização material I",
@@ -221,6 +223,11 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Persuasão",
+          "pages": 259,
+          "read": 0
         },
         {
           "title": "Capitães da Areia",
@@ -533,13 +540,6 @@
         {
           "title": "Gota d’água",
           "pages": 176,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "O último leitor",
-          "pages": 161,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2256,6 +2256,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "O último leitor",
+          "pages": 161,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2383,7 +2390,9 @@
         {
           "title": "Jane Eyre",
           "pages": 791,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Princípio do Infinito: Um perfil de Luiz Carlos da Vila",
@@ -4592,5 +4601,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-13T00:07:11.083Z"
+  "updatedAt": "2026-12-13T01:13:03.995Z"
 }
