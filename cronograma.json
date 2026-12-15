@@ -1751,7 +1751,7 @@
         {
           "title": "O fim da morte",
           "pages": 953,
-          "read": 218,
+          "read": 649,
           "startedOn": "2026-10-09",
           "finishedOn": ""
         },
@@ -3331,7 +3331,9 @@
         {
           "title": "Antologia da literatura fantástica",
           "pages": 571,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "As fenícias",
@@ -4622,5 +4624,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-13T03:16:32.280Z"
+  "updatedAt": "2026-12-15T04:34:05.686Z"
 }
