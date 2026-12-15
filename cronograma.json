@@ -1701,13 +1701,6 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
-        },
-        {
-          "title": "Feliz ano novo",
-          "pages": 172,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
         }
       ]
     },
@@ -2057,6 +2050,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Júlio César",
+          "pages": 201,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Presentes",
           "pages": 309,
           "read": 0,
@@ -2269,6 +2269,13 @@
         {
           "title": "A bela Madame Vargas",
           "pages": 76,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Ética a Nicômaco",
+          "pages": 256,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3185,8 +3192,8 @@
           "finishedOn": ""
         },
         {
-          "title": "Ética a Nicômaco",
-          "pages": 256,
+          "title": "Feliz ano novo",
+          "pages": 172,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3891,13 +3898,6 @@
         {
           "title": "A máquina do golpe: 1964: Como foi desmontada a democracia no Brasil",
           "pages": 394,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Júlio César",
-          "pages": 201,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4624,5 +4624,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-15T04:34:05.686Z"
+  "updatedAt": "2026-12-15T04:36:27.808Z"
 }
