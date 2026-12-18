@@ -1,5 +1,5 @@
 {
-  "start": "2026-12-15",
+  "start": "2026-12-18",
   "pagesPerDay": 80,
   "weekdays": [
     true,
@@ -316,6 +316,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Um médico rural",
+          "pages": 88,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Bullshit jobs",
           "pages": 369,
           "read": 0,
@@ -409,13 +416,6 @@
         {
           "title": "Escolas de samba do Rio de Janeiro",
           "pages": 646,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Alceste",
-          "pages": 99,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -1123,13 +1123,6 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
-        },
-        {
-          "title": "A greve do sexo (Lisístrata)",
-          "pages": 92,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
         }
       ]
     },
@@ -1173,7 +1166,7 @@
         {
           "title": "Último turno",
           "pages": 482,
-          "read": 53,
+          "read": 133,
           "startedOn": "2026-10-22",
           "finishedOn": ""
         },
@@ -1416,13 +1409,6 @@
           "finishedOn": ""
         },
         {
-          "title": "O estrangeiro",
-          "pages": 114,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Moby Dick",
           "pages": 656,
           "read": 0,
@@ -1467,6 +1453,13 @@
         {
           "title": "Maracanã: quando a cidade era terreiro",
           "pages": 280,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Carta ao pai",
+          "pages": 88,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -1701,6 +1694,13 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "In Nomine Dei",
+          "pages": 164,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -1739,13 +1739,6 @@
           "pages": 437,
           "read": 77,
           "startedOn": "2026-09-18",
-          "finishedOn": ""
-        },
-        {
-          "title": "O fim da morte",
-          "pages": 953,
-          "read": 649,
-          "startedOn": "2026-10-09",
           "finishedOn": ""
         },
         {
@@ -2279,6 +2272,20 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "A greve do sexo (Lisístrata)",
+          "pages": 92,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Feliz ano novo",
+          "pages": 172,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2649,8 +2656,8 @@
           "finishedOn": ""
         },
         {
-          "title": "In Nomine Dei",
-          "pages": 164,
+          "title": "Alceste",
+          "pages": 99,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -2933,6 +2940,13 @@
           "finishedOn": ""
         },
         {
+          "title": "O estrangeiro",
+          "pages": 114,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "As palavras de Freud",
           "pages": 354,
           "read": 0,
@@ -3054,13 +3068,6 @@
         {
           "title": "Encantamento: sobre política de vida",
           "pages": 42,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Carta ao pai",
-          "pages": 88,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3190,13 +3197,6 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
-        },
-        {
-          "title": "Feliz ano novo",
-          "pages": 172,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
         }
       ]
     },
@@ -3224,6 +3224,13 @@
           "finishedOn": "2026-10-13"
         },
         {
+          "title": "O fim da morte",
+          "pages": 953,
+          "read": 953,
+          "startedOn": "2026-10-09",
+          "finishedOn": "2026-12-17"
+        },
+        {
           "title": "Antígona",
           "pages": 85,
           "read": 35,
@@ -3240,8 +3247,8 @@
         {
           "title": "O reino",
           "pages": 546,
-          "read": 5,
-          "startedOn": "2026-11-28",
+          "read": 0,
+          "startedOn": "",
           "finishedOn": ""
         },
         {
@@ -4488,13 +4495,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Um médico rural",
-          "pages": 88,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Os Lusíadas (Edição Didática) - Volume I",
           "pages": 504,
           "read": 0,
@@ -4624,5 +4624,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-15T04:36:27.808Z"
+  "updatedAt": "2026-12-18T06:00:16.474Z"
 }
