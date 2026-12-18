@@ -3958,8 +3958,8 @@
         {
           "title": "O livro de areia",
           "pages": 116,
-          "read": 4,
-          "startedOn": "2026-11-28",
+          "read": 0,
+          "startedOn": "",
           "finishedOn": ""
         },
         {
@@ -4624,5 +4624,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-18T06:00:16.474Z"
+  "updatedAt": "2026-12-18T06:03:32.336Z"
 }
