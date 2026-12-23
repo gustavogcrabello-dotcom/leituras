@@ -1,5 +1,5 @@
 {
-  "start": "2026-12-18",
+  "start": "2026-12-24",
   "pagesPerDay": 80,
   "weekdays": [
     true,
@@ -1164,13 +1164,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Último turno",
-          "pages": 482,
-          "read": 133,
-          "startedOn": "2026-10-22",
-          "finishedOn": ""
-        },
-        {
           "title": "Dossiê fantasma",
           "pages": 432,
           "read": 0,
@@ -1742,6 +1735,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Outsider",
+          "pages": 662,
+          "read": 196,
+          "startedOn": "2026-12-21",
+          "finishedOn": ""
+        },
+        {
           "title": "Sangue Sábio",
           "pages": 203,
           "read": 0,
@@ -2183,6 +2183,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Com sangue",
+          "pages": 537,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
           "title": "Holly",
           "pages": 592,
           "read": 0,
@@ -2190,18 +2197,9 @@
           "finishedOn": ""
         },
         {
-          "title": "Outsider",
-          "pages": 662,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Com sangue",
-          "pages": 537,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
+          "title": "Não pisque",
+          "pages": 602,
+          "read": 0
         },
         {
           "title": "Um conto de duas cidades",
@@ -3233,9 +3231,9 @@
         {
           "title": "Antígona",
           "pages": 85,
-          "read": 35,
+          "read": 85,
           "startedOn": "2026-10-13",
-          "finishedOn": ""
+          "finishedOn": "2026-12-23"
         },
         {
           "title": "Querida konbini",
@@ -3949,6 +3947,13 @@
           "finishedOn": "2026-11-12"
         },
         {
+          "title": "Último turno",
+          "pages": 482,
+          "read": 482,
+          "startedOn": "2026-10-22",
+          "finishedOn": "2026-12-20"
+        },
+        {
           "title": "Memórias do Mediterrâneo",
           "pages": 395,
           "read": 82,
@@ -4624,5 +4629,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-18T06:03:32.336Z"
+  "updatedAt": "2026-12-23T23:59:18.707Z"
 }
