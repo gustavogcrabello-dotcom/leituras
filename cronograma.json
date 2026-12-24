@@ -1,5 +1,5 @@
 {
-  "start": "2026-12-24",
+  "start": "2027-01-01",
   "pagesPerDay": 80,
   "weekdays": [
     true,
@@ -4629,5 +4629,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-24T00:02:32.529Z"
+  "updatedAt": "2026-12-24T00:04:08.818Z"
 }
