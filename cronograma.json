@@ -1694,6 +1694,20 @@
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
+        },
+        {
+          "title": "Ética a Nicômaco",
+          "pages": 256,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "A greve do sexo (Lisístrata)",
+          "pages": 92,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         }
       ]
     },
@@ -2260,20 +2274,6 @@
         {
           "title": "A bela Madame Vargas",
           "pages": 76,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Ética a Nicômaco",
-          "pages": 256,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "A greve do sexo (Lisístrata)",
-          "pages": 92,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4629,5 +4629,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-23T23:59:18.707Z"
+  "updatedAt": "2026-12-24T00:00:34.241Z"
 }
