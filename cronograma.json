@@ -600,13 +600,6 @@
           "finishedOn": ""
         },
         {
-          "title": "Os assassinatos da Casa Decagonal",
-          "pages": 285,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
           "title": "Salvar o fogo",
           "pages": 341,
           "read": 0,
@@ -616,6 +609,13 @@
         {
           "title": "Coração sem medo",
           "pages": 336,
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
+        },
+        {
+          "title": "Os assassinatos da Casa Decagonal",
+          "pages": 285,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -3257,7 +3257,7 @@
           "finishedOn": ""
         },
         {
-          "title": "Nas Ruínas do Neoliberalismo: a Ascensão da Política Antidemocrática no Ocidente",
+          "title": "Nas ruínas do neoliberalismo: a Ascensão da Política Antidemocrática no Ocidente",
           "pages": 256,
           "read": 0,
           "startedOn": "",
@@ -4629,5 +4629,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-24T00:00:34.241Z"
+  "updatedAt": "2026-12-24T00:02:32.529Z"
 }
