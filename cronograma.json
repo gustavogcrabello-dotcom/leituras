@@ -1756,6 +1756,13 @@
           "finishedOn": ""
         },
         {
+          "title": "Com sangue",
+          "pages": 537,
+          "read": 6,
+          "startedOn": "2026-12-29",
+          "finishedOn": ""
+        },
+        {
           "title": "Sangue Sábio",
           "pages": 203,
           "read": 0,
@@ -2192,13 +2199,6 @@
         {
           "title": "Os vestígios do dia",
           "pages": 307,
-          "read": 0,
-          "startedOn": "",
-          "finishedOn": ""
-        },
-        {
-          "title": "Com sangue",
-          "pages": 537,
           "read": 0,
           "startedOn": "",
           "finishedOn": ""
@@ -4631,5 +4631,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-29T03:36:53.650Z"
+  "updatedAt": "2026-12-29T03:37:35.996Z"
 }
