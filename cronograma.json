@@ -1742,17 +1742,17 @@
           "finishedOn": "2026-11-12"
         },
         {
+          "title": "Outsider",
+          "pages": 662,
+          "read": 662,
+          "startedOn": "2026-12-21",
+          "finishedOn": "2026-12-28"
+        },
+        {
           "title": "Perdido em Marte",
           "pages": 437,
           "read": 77,
           "startedOn": "2026-09-18",
-          "finishedOn": ""
-        },
-        {
-          "title": "Outsider",
-          "pages": 662,
-          "read": 196,
-          "startedOn": "2026-12-21",
           "finishedOn": ""
         },
         {
@@ -2213,7 +2213,9 @@
         {
           "title": "Não pisque",
           "pages": 602,
-          "read": 0
+          "read": 0,
+          "startedOn": "",
+          "finishedOn": ""
         },
         {
           "title": "Um conto de duas cidades",
@@ -4629,5 +4631,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-24T00:04:08.818Z"
+  "updatedAt": "2026-12-29T03:36:53.650Z"
 }
