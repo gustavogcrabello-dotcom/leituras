@@ -1758,7 +1758,7 @@
         {
           "title": "Com sangue",
           "pages": 537,
-          "read": 6,
+          "read": 412,
           "startedOn": "2026-12-29",
           "finishedOn": ""
         },
@@ -4631,5 +4631,5 @@
     }
   ],
   "view": "pending",
-  "updatedAt": "2026-12-29T03:37:35.996Z"
+  "updatedAt": "2026-12-31T22:53:50.717Z"
 }
